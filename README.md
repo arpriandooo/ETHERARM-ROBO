@@ -7,8 +7,8 @@ Source Code Proyek ETHERARM ROBO
 ETHERARM ROBO merupakan proyek pengembangan lengan robot mini berbasis ESP32 yang dikendalikan melalui antarmuka web. Sistem menggunakan empat motor servo untuk menggerakkan bagian basis, bahu, siku, dan gripper.
 
 ## Struktur File
-- `EtherArm-Robo.ino` – Program utama ESP32.
-- `gambar.h` – File aset gambar untuk antarmuka website.
+- EtherArm-Robo.ino – Program utama ESP32.
+- gambar.h – File aset gambar untuk antarmuka website.
 
 ## Library yang Digunakan
 - ESP32Servo
@@ -16,8 +16,8 @@ ETHERARM ROBO merupakan proyek pengembangan lengan robot mini berbasis ESP32 yan
 - AsyncTCP
 
 ## Cara Menggunakan
-1. Buka file `EtherArm-Robo.ino` menggunakan Arduino IDE.
-2. Pastikan file `gambar.h` berada dalam folder yang sama.
+1. Buka file EtherArm-Robo.ino menggunakan Arduino IDE.
+2. Pastikan file gambar.h berada dalam folder yang sama.
 3. Pastikan board ESP32 dan library yang dibutuhkan telah tersedia.
 4. Sesuaikan konfigurasi Wi-Fi dan servo jika diperlukan.
 5. Upload program ke board ESP32.
